@@ -1,0 +1,211 @@
+
+
+*{
+    margin : 0;
+    font-family : arilal;
+    border : border-box;
+}
+
+.navbar{
+    background-color : black;
+    height : 60px;
+    color : white;
+    display : flex;
+    align-items : center;
+    justify-content : space-evenly ;
+    
+    
+}
+.nav_logo{
+    height : 20px;
+    width : 50px;
+    
+    
+}
+.logo{
+    background-image : url("download.png");
+    background-size: cover;
+    height: 20px;
+    width : 80px;
+    
+    
+
+}
+.location1{
+    font-size: 10px;
+    margin-left: 40px;
+}
+.parh {
+    margin-left : 5px;
+}
+.location2{
+    font-size: 12px;
+    margin : 6px;
+}
+.border{
+    background-color : 1.5px solid transparent;
+    padding : 5px;
+}
+.border:hover{
+    border : 1.5px solid white;
+
+}
+.option {
+    height : 30px;
+     background-color : rgb(244, 226, 226);
+    border-radius : 2px;
+     
+}
+.seach_amazon {
+    height : 25px;
+    width : 400px;
+}
+#search{
+    
+    background-color : orange;
+
+    height : 32px;
+    width : 35px;
+    border-radius : 3px;
+    
+    
+}
+.search1 {
+    display : flex;
+    align-items : center;
+    border-radius : 4px;
+    overflow : hidden;
+    border: none ;
+    outline : none;
+
+    border-radius : 5px;
+    
+}
+.search1:hover {
+    border : 1.5px solid orange;
+}
+.account1 {
+    font-size : 11px 
+}
+.account2{
+    font-size : 12px;
+}
+.account{
+    font-size : 12px;
+}
+.return {
+     font-size : 9px;
+}
+.order {
+    font-size : 12px;
+}
+.anurag {
+    font-size: 12px;
+}
+.cart2 {
+    font-size : 12px;
+
+}
+.navbar1{
+    background-color : #222f3d;
+    height : 32px;
+    display : flex;
+    color : white;
+    align-items : center;
+    
+    
+}
+.navbar1-ops p{
+    display : inline;
+                 
+     
+}
+.navabar1-ops {
+    width : 70%;
+    font-size : 6px;
+}
+.navbar1-deals {
+    font-size : 6px;
+    font-weight : 700;
+}
+.all{
+    font-size : 12px;
+    margin-left : 20px;
+}
+.today {
+    font-size : 12px;
+    margin-left : 25px;
+}
+.prime{
+    font-size : 12px;
+    margin-left : 25px;
+}
+.regirty {
+    font-size : 12px;
+    margin-left : 25px;
+}
+.cust {
+    font-size : 12px;
+    margin-left : 25px;
+}
+.git {
+    font-size : 12px;
+    margin-left : 25px;
+}
+.sell {
+    font-size : 12px;
+    margin-left : 25px;
+}
+.hero{
+    background-image : url("hero.jpg");
+    background-size : cover;
+    height: 250px;
+    display : flex;
+    justify-content : center;
+    align-items : flex-end;
+}
+.text1 {
+    background-color : white;
+    color : balck;
+    height : 35px;
+    display : flex;
+    align-items : center;
+    justify-content : center;
+    margin-bottom : 10px;
+    font-size: 0.85rem;
+    width : 90%;
+}
+.text1 a{
+    color : #007185;
+    
+}
+.boxes {
+    display : flex;
+    justify-content : space-evenly;
+    background-color : rgb(192, 157, 224);
+    flex-wrap : wrap
+    
+}
+.box{
+    
+    height : 220px;
+    width : 22%;
+    justify-content : space-evenly;
+    background-color : white;
+    margin-top: 25px;
+}
+.box-image
+{
+    height : 140px;
+    background-size : cover;
+    padding : 12px 0px 12px;
+    margin-top: 7px;
+    margin-bottom : 10px
+
+} 
+.box-content{
+    margin-right : 10px;
+    margin-left : 10px;
+
+}
+
